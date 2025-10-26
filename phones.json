@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15 Pro",
+    "price": 1199,
+    "description": "Apple’s premium smartphone featuring the A17 Pro chip, titanium build, and advanced triple-camera system.",
+    "image": "https://images.unsplash.com/photo-1695619575474-9b45e37bc1e6?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170"
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S24 Ultra",
+    "price": 1099,
+    "description": "Samsung’s top-tier flagship with a 200MP camera, S Pen support, and Snapdragon 8 Gen 3 processor.",
+    "image": "https://images.samsung.com/galaxy-s24-ultra.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Google Pixel 8 Pro",
+    "price": 999,
+    "description": "Google’s clean Android experience powered by the Tensor G3 chip and intelligent AI camera features.",
+    "image": "https://images.google.com/pixel-8-pro.jpg"
+  },
+  {
+    "id": 4,
+    "name": "OnePlus 12",
+    "price": 899,
+    "description": "Performance-focused phone with Snapdragon 8 Gen 3, 120Hz AMOLED display, and super-fast charging.",
+    "image": "https://images.oneplus.com/oneplus-12.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Xiaomi 14 Pro",
+    "price": 799,
+    "description": "High-end Xiaomi phone featuring a Leica camera system and stunning LTPO AMOLED display.",
+    "image": "https://images.mi.com/xiaomi-14-pro.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Realme GT 6",
+    "price": 599,
+    "description": "Flagship-level performance at an affordable price with Snapdragon 8s Gen 3 and 120Hz display.",
+    "image": "https://images.realme.com/realme-gt-6.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Nothing Phone (2)",
+    "price": 699,
+    "description": "Stylish transparent design with Glyph interface and Snapdragon 8+ Gen 1 performance.",
+    "image": "https://images.nothing.tech/phone-2.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Asus ROG Phone 8 Pro",
+    "price": 1099,
+    "description": "Gaming powerhouse with 165Hz AMOLED display, advanced cooling, and Snapdragon 8 Gen 3.",
+    "image": "https://images.asus.com/rog-phone-8-pro.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Motorola Edge 50 Ultra",
+    "price": 849,
+    "description": "Sleek design, curved OLED display, and a powerful 200MP main camera with AI enhancements.",
+    "image": "https://images.motorola.com/edge-50-ultra.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Sony Xperia 1 V",
+    "price": 999,
+    "description": "Professional-grade photography phone with 4K OLED display and real-time eye autofocus.",
+    "image": "https://images.sony.com/xperia-1-v.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Vivo X100 Pro",
+    "price": 899,
+    "description": "Equipped with Zeiss optics, Dimensity 9300 chip, and vibrant AMOLED display for photography lovers.",
+    "image": "https://images.vivo.com/vivo-x100-pro.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Oppo Find X7 Ultra",
+    "price": 999,
+    "description": "Elegant flagship with advanced camera sensors, periscope zoom, and sleek curved design.",
+    "image": "https://images.oppo.com/find-x7-ultra.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Honor Magic 6 Pro",
+    "price": 949,
+    "description": "Premium phone with curved display, strong battery life, and Snapdragon 8 Gen 3 chipset.",
+    "image": "https://images.honor.com/magic-6-pro.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Infinix Zero Ultra",
+    "price": 499,
+    "description": "Budget-friendly smartphone offering 180W fast charging and a 120Hz AMOLED screen.",
+    "image": "https://images.infinix.com/zero-ultra.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Tecno Phantom X2 Pro",
+    "price": 549,
+    "description": "Stylish phone with retractable portrait lens, Dimensity 9000 chip, and curved AMOLED display.",
+    "image": "https://images.tecno.com/phantom-x2-pro.jpg"
+  }
+]
